@@ -4,6 +4,8 @@
 
 A map of the physical side of AI: who makes the lasers, memory, packaging and power gear behind it, who depends on whom, and where it looks tight.
 
+**[Open the live site](https://ashtonbendavid.github.io/ai-assembled/)**
+
 ![The map, tracing indium through lasers to data centers](docs/map.png)
 
 ## Why I built it
